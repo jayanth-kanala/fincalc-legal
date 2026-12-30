@@ -3,62 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FinCalc – Legal &amp; Support</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f8faf9;
-      --card: #ffffff;
-      --text: #111827;
-      --muted: #4b5563;
-      --accent: #0f766e;
-      --border: #e5e7eb;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f1414;
-        --card: #182020;
-        --text: #f3f4f6;
-        --muted: #9ca3af;
-        --accent: #2dd4bf;
-        --border: #273232;
-      }
-    }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    main {
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 16px;
-    }
-    h1 { margin-top: 0; font-size: 1.75rem; }
-    a { color: var(--accent); font-weight: 600; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .muted { color: var(--muted); font-size: 0.95rem; }
-  </style>
+  <meta name="description" content="FinCalc is an offline, zero-ad Indian finance calculator app for Android — covering Salary &amp; Tax, SIP, Lumpsum, FD, RD, PPF, SSY, EPF, NPS, Gratuity, and Loan EMIs.">
+  <title>FinCalc – Offline Indian Financial Calculators</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <header>
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="./index.html">
+        <svg width="28" height="28" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <rect width="100" height="100" rx="28" fill="#006FEE"/>
+          <rect x="18" y="18" width="64" height="64" rx="10" fill="#ffffff" fill-opacity="0.16"/>
+          <path d="M26 64 L42 48 L54 58 L74 34 M60 34 L74 34 L74 48" stroke="#ffffff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="26" y="71" width="48" height="6" rx="3" fill="#ffffff"/>
+        </svg>
+        FinCalc
+      </a>
+      <div class="nav-links">
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="#features">Features</a>
+        <a href="#calculators">Calculators</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms &amp; Disclaimer</a>
+      </div>
+    </nav>
+  </header>
+
   <main>
-    <div class="card">
-      <h1>FinCalc</h1>
-      <p class="muted">Offline Indian Financial, Investment, Retirement, Loan &amp; Tax Calculators</p>
-      <ul>
-        <li><a href="./privacy.html">Privacy Policy</a></li>
-        <li><a href="./terms.html">Terms &amp; Conditions and Financial Disclaimer</a></li>
-      </ul>
-    </div>
+    <section class="hero">
+      <span class="pill">India (&#8377; / en-IN) &middot; 100% Offline &middot; Zero Ads</span>
+      <h1>Personal finance calculators built for India, without tracking.</h1>
+      <p>
+        FinCalc brings together 21 salary, income tax, mutual fund, deposit, retirement, and loan EMI
+        calculators in a fast Material 3 Android app. Every calculation runs locally on your device
+        with interactive charts, yearly amortization schedules, and instant comparisons.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#calculators">Explore 21 Calculators</a>
+        <a class="btn" href="./privacy.html">Read Privacy Policy</a>
+        <a class="btn" href="./terms.html#disclaimer">Financial Disclaimer</a>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title">Why FinCalc</h2>
+      <p class="section-subtitle">Designed for everyday planning across phones, foldables, and tablets.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Charts &amp; Yearly Schedules</h3>
+          <p>Inspect invested principal vs. gains, year-by-year growth breakdowns, and monthly loan amortization tables.</p>
+        </article>
+        <article class="card">
+          <h3>Real-World Planning Tools</h3>
+          <p>Toggle annual SIP step-ups, inflation-adjusted returns, recurring or one-time loan prepayments, and RSU/ESOP salary pay.</p>
+        </article>
+        <article class="card">
+          <h3>Instant Search &amp; Favourites</h3>
+          <p>Filter by category or keyword in one tap, pin go-to calculators to Favourites, and share plain-text summaries.</p>
+        </article>
+        <article class="card">
+          <h3>Official Reference Guides</h3>
+          <p>Built-in About &amp; FAQs summarize statutory limits and point to Income Tax India, India Post, EPFO, RBI, and PFRDA portals.</p>
+        </article>
+        <article class="card">
+          <h3>Adaptive Material 3 UI</h3>
+          <p>Clean Light &amp; Dark themes, Indian Lakh/Crore formatting, two-pane tablet layouts, and foldable posture support.</p>
+        </article>
+        <article class="card">
+          <h3>Private by Design</h3>
+          <p>No sign-in, no ads, no third-party analytics SDKs, and no internet permission in the app binary.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="calculators">
+      <h2 class="section-title">21 Built-In Calculators</h2>
+      <p class="section-subtitle">Organized into five focused categories matching the app.</p>
+      <div class="grid-wide">
+        <article class="card">
+          <h3>Salary &amp; Tax (3)</h3>
+          <ul class="calc-list">
+            <li>Salary Calculator <span>&mdash; CTC to monthly take-home, PF, RSU/ESOP &amp; tax</span></li>
+            <li>Old vs New Tax Regime <span>&mdash; 80C/80D deductions, rebate &amp; marginal relief</span></li>
+            <li>HRA Exemption Calculator <span>&mdash; Section 10(13A) metro &amp; non-metro limits</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Investments (5)</h3>
+          <ul class="calc-list">
+            <li>SIP Calculator <span>&mdash; step-up SIP, inflation view &amp; plan comparison</span></li>
+            <li>Goal SIP Calculator <span>&mdash; monthly SIP needed for a target corpus</span></li>
+            <li>Lumpsum Calculator <span>&mdash; one-time equity/fund compounding</span></li>
+            <li>SWP Calculator <span>&mdash; systematic monthly withdrawal longevity</span></li>
+            <li>CAGR Calculator <span>&mdash; annualized growth rate over custom years</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Savings &amp; Deposits (4)</h3>
+          <ul class="calc-list">
+            <li>FD Calculator <span>&mdash; cumulative maturity &amp; periodic payouts</span></li>
+            <li>RD Calculator <span>&mdash; recurring deposit maturity &amp; interest earned</span></li>
+            <li>PPF Calculator <span>&mdash; 15-year+ tax-free accrual schedule</span></li>
+            <li>SSY Calculator <span>&mdash; Sukanya Samriddhi Yojana maturity &amp; lock-in</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Retirement (3)</h3>
+          <ul class="calc-list">
+            <li>EPF Calculator <span>&mdash; employee/employer PF &amp; EPS projection</span></li>
+            <li>NPS Calculator <span>&mdash; corpus, 60% lumpsum &amp; monthly annuity</span></li>
+            <li>Gratuity Calculator <span>&mdash; payout &amp; tax-exempt limit estimate</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Loans &amp; EMI (6)</h3>
+          <ul class="calc-list">
+            <li>Home, Personal, Car, Two-Wheeler, Education &amp; Loan EMI</li>
+            <li>Prepayment &amp; Offer Compare <span>&mdash; simulate recurring/extra payments &amp; compare lender rates side-by-side</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section aria-label="Privacy Summary">
+      <div class="privacy-box">
+        <div>
+          <h2>Offline &amp; Zero-Data Guarantee</h2>
+          <p>
+            All calculator inputs, theme preferences, and starred favourites stay strictly inside local device
+            storage. Reset everything back to defaults anytime in <strong>Settings &rarr; Reset to Defaults</strong>.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="./privacy.html">View Privacy Policy</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>FinCalc &middot; Educational &amp; planning estimates only</span>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms &amp; Conditions</a>
+        <a href="./terms.html#disclaimer">Financial Disclaimer</a>
+      </div>
+    </footer>
   </main>
 </body>
 </html>
